@@ -1,0 +1,15 @@
+name: profile_app
+description: Flutter Column and Row layout practice
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/profile.jpg
